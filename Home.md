@@ -1,11 +1,46 @@
 # WebAssignment 2a
 
-* Business Description
-* A list of the webpages (including purpose and content of each webpages)
-* Look and feel requirements
-* Requirements of XML data file, SVG, audio/video
-1. XML data file
-2. SVG
-3. Audio/Video
-* Resign diagram
+* ## Business Description
+We share information about upcoming films and recommend some movies.
+* ## A list of the webpages (including purpose and content of each webpages)
+1. Home(landmark)<br>
+Main page
+
+1. About us / Copyright(footer)(landmark)<br>
+Explanation about us
+
+1. FAQ (landmark)<br>
+Common questions and answers
+
+1. Contact(landmark)<br>
+How to contact us (not only email, also social media links)
+
+1. Movie info (movie title can be a web page title?)<br>
+To provide basic information about the movie. e.g. actors, poster, trailer videos… etc. 
+
+1. Ranking(Box office… etc.)<br>
+People can see which film is popular now. 
+
+1. Announcement<br>
+Our updates, international film festival, famous film award ceremonies… etc. 
+
+1. Coming soon<br>
+The movies which will be released. It would include released date and basic information(appearing actors, posters, trailers(if they announced)). 
+
+1. Our recommendation<br>
+After regular discussion, we will announce our recommendation and write a brief summary of discussion about it. 
+
+1. In Theaters(landmark)<br>
+The movies you can watch now in theaters...
+
+* ## Look and feel requirements
+### Theme
+  * Background color: dark grey(#222) / light grey~beige(#F3F3F0)
+  * Point color: #FF8868
+### Basic layout
+* ## Requirements of XML data file, SVG, audio/video
+1. **XML data file**: Ranking
+1. **SVG**: Logo
+1. **Audio/Video**: Trailer, soundtrack(copyright issue…)
+* ## Design diagram
 
