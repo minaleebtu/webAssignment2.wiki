@@ -41,7 +41,7 @@ The movies you can watch now in theaters...
 * ## Requirements of XML data file, SVG, audio/video
 1. **XML data file**: Ranking
 1. **SVG**: Logo
-1. **Audio/Video**: Trailer, soundtrack(copyright issue…)
+1. **Audio/Video**: Trailer, soundtrack
 * ## Design diagram
 ![image](https://user-images.githubusercontent.com/57717218/69469547-be290600-0d91-11ea-87df-9c16af846144.png)
 
