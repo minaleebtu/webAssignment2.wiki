@@ -40,6 +40,8 @@ The movies you can watch now in theaters...
   * Point color: #FF8868
 ### Font
   * Oxygen
+![image](https://user-images.githubusercontent.com/57717218/69470949-cafe2780-0d9a-11ea-9a66-3f9474e67d1d.png)
+
 ### Basic layout
 * ## Requirements of XML data file, SVG, audio/video
 1. **XML data file**: Ranking
