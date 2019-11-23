@@ -1,7 +1,7 @@
 # WebAssignment 2a
 
 * ## Business Description
-A FilmBox is a movie club for those who love cinema and movies in Cottbus, Germany. Our goal is to bring compelling upcoming and famous films to the great public. We regularly meet up to watch movies together with having savory dining or drinks. You can get information about upcoming films and recommend some great movies which are worth to watch on our website.
+&nbsp;A FilmBox is a movie club for those who love cinema and movies in Cottbus, Germany. Our goal is to bring compelling upcoming and famous films to the great public. We regularly meet up to watch movies together with having savory dining or drinks. You can get information about upcoming films and recommend some great movies which are worth to watch on our website.
 
 * ## A list of the webpages
 1. home.html (landmark)<br>
@@ -50,8 +50,7 @@ A FilmBox is a movie club for those who love cinema and movies in Cottbus, Germa
   * Point color: #FF8868
 ### Font
   * Oxygen
-
-![image](https://user-images.githubusercontent.com/57717218/69470949-cafe2780-0d9a-11ea-9a66-3f9474e67d1d.png)
+<img src="https://user-images.githubusercontent.com/57717218/69470949-cafe2780-0d9a-11ea-9a66-3f9474e67d1d.png" width="500" height="200" alt="Oxygen font">
 
 ### Basic layout
 ![image](https://user-images.githubusercontent.com/57717218/69471382-a441f000-0d9e-11ea-93c0-cb20eeb6f51d.png)
@@ -59,7 +58,8 @@ A FilmBox is a movie club for those who love cinema and movies in Cottbus, Germa
 * ## Requirements of XML data file, SVG, audio/video
 1. **XML data file**: Ranking of movies
 1. **SVG**: Logo
-![image](https://user-images.githubusercontent.com/57967202/69471796-d6098580-0da3-11ea-916c-451ddcc03e84.PNG)
+<img src="https://user-images.githubusercontent.com/57967202/69471796-d6098580-0da3-11ea-916c-451ddcc03e84.PNG" width="300" height="250" alt="logo_svg">
+
 1. **Audio/Video**: Movie trailer or soundtrack
 
 * ## Design diagram
