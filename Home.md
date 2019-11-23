@@ -59,6 +59,7 @@ A FilmBox is a movie club for those who love cinema and movies in Cottbus, Germa
 * ## Requirements of XML data file, SVG, audio/video
 1. **XML data file**: Ranking of movies
 1. **SVG**: Logo
+![image](https://github.com/minaleebtu/webAssignment2/issues/3#issue-527498855)
 1. **Audio/Video**: Movie trailer or soundtrack
 
 * ## Design diagram
