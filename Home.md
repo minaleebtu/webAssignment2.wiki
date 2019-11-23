@@ -3,36 +3,46 @@
 * ## Business Description
 A FilmBox is a movie club for those who love cinema and movies in Cottbus, Germany. Our goal is to bring compelling upcoming and famous films to the great public. We regularly meet up to watch movies together with having savory dining or drinks. You can get information about upcoming films and recommend some great movies which are worth to watch on our website.
 
-* ## A list of the webpages (including purpose and content of each webpages)
-1. Home(landmark)<br>
-Main page
+* ## A list of the webpages
+1. home.html (landmark)<br>
+   * Main page
+   * Title: Main Page
 
-1. About us / Copyright(footer)(landmark)<br>
-Explanation about us
+1. aboutUs.html (landmark)<br>
+   * Explanation about us
+   * Title: About us
 
-1. FAQ (landmark)<br>
-Common questions and answers
+1. faq.html (landmark)<br>
+   * Common questions and answers
+   * Title: FAQ
 
-1. Contact(landmark)<br>
-How to contact us (not only email, also social media links)
+1. contact.html(landmark)<br>
+   * How to contact us (not only email, also social media links)
+   * Title: Contact Us
 
-1. Movie info (movie title can be a web page title?)<br>
-To provide basic information about the movie. e.g. actors, poster, trailer videos… etc. 
+1. movieInfo.html (movie title can be a web page title?)<br>
+   * To provide basic information about the movie. e.g. actors, poster, trailer videos… etc. 
+   * Title: Movie Info
 
-1. Ranking(Box office… etc.)<br>
-People can see which film is popular now. 
+1. movieRanking.html (Box office… etc.)<br>
+   * People can see which film is popular now. 
+   * Title: Ranking of Movies
 
-1. Announcement<br>
-Our updates, international film festival, famous film award ceremonies… etc. 
+1. announcement.html <br>
+   * Our updates, international film festival, famous film award ceremonies… etc. 
+   * Title: Announcement
 
-1. Coming soon<br>
-The movies which will be released. It would include released date and basic information(appearing actors, posters, trailers(if they announced)). 
+1. movieReleased<br>
+   * The movies which will be released. It would include released date and basic information(appearing actors, posters, trailers(if they announced)). 
+   * Title: Coming soon
 
-1. Our recommendation<br>
-After regular discussion, we will announce our recommendation and write a brief summary of discussion about it. 
+1. movieRecommend.html<br>
+   * After regular discussion, we will announce our recommendation and write a brief summary of discussion about it. 
+   * Title: Our Recommendation
 
-1. In Theaters(landmark)<br>
-The movies you can watch now in theaters...
+1. movieInTheater.html (landmark)<br>
+   * The movies you can watch now in theaters.
+   *  Title: In Theaters
 
 * ## Look and feel requirements
 ### Theme
