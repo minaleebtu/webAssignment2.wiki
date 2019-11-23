@@ -1,7 +1,7 @@
 # WebAssignment 2a
 
 * ## Business Description
-A FilmBox is a movie club for those who love cinema and movies in Cottbus, Germany. Our goal is to bring compelling upcoming and famous films to the great public. We share information about upcoming films and recommend some great movies which are worth to watch.
+A FilmBox is a movie club for those who love cinema and movies in Cottbus, Germany. Our goal is to bring compelling upcoming and famous films to the great public. We regularly meet up to watch movies together with having savory dining or drinks. You can get information about upcoming films and recommend some great movies which are worth to watch on our website.
 
 * ## A list of the webpages (including purpose and content of each webpages)
 1. Home(landmark)<br>
