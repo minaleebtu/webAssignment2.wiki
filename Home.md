@@ -38,6 +38,8 @@ The movies you can watch now in theaters...
 ### Theme
   * Background color: dark grey(#222) / light grey~beige(#F3F3F0)
   * Point color: #FF8868
+### Font
+  * Oxygen
 ### Basic layout
 * ## Requirements of XML data file, SVG, audio/video
 1. **XML data file**: Ranking
