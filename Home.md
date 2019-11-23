@@ -28,7 +28,7 @@ A FilmBox is a movie club for those who love cinema and movies in Cottbus, Germa
    * People can see which film is popular now. 
    * Title: Ranking of Movies
 
-1. announcement.html <br>
+1. announce.html <br>
    * Our updates, international film festival, famous film award ceremonies… etc. 
    * Title: Announcement
 
