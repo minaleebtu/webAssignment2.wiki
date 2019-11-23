@@ -32,7 +32,7 @@ A FilmBox is a movie club for those who love cinema and movies in Cottbus, Germa
    * Our updates, international film festival, famous film award ceremonies… etc. 
    * Title: Announcement
 
-1. movieReleased<br>
+1. movieUpcoming.html <br>
    * The movies which will be released. It would include released date and basic information(appearing actors, posters, trailers(if they announced)). 
    * Title: Coming soon
 
