@@ -53,10 +53,12 @@ A FilmBox is a movie club for those who love cinema and movies in Cottbus, Germa
 ![image](https://user-images.githubusercontent.com/57717218/69470949-cafe2780-0d9a-11ea-9a66-3f9474e67d1d.png)
 
 ### Basic layout
+
 * ## Requirements of XML data file, SVG, audio/video
 1. **XML data file**: Ranking
 1. **SVG**: Logo
 1. **Audio/Video**: Trailer, soundtrack
+
 * ## Design diagram
 ![image](https://user-images.githubusercontent.com/57717218/69469547-be290600-0d91-11ea-87df-9c16af846144.png)
 
