@@ -50,15 +50,16 @@ A FilmBox is a movie club for those who love cinema and movies in Cottbus, Germa
   * Point color: #FF8868
 ### Font
   * Oxygen
+
 ![image](https://user-images.githubusercontent.com/57717218/69470949-cafe2780-0d9a-11ea-9a66-3f9474e67d1d.png)
 
 ### Basic layout
 ![image](https://user-images.githubusercontent.com/57717218/69471382-a441f000-0d9e-11ea-93c0-cb20eeb6f51d.png)
 
 * ## Requirements of XML data file, SVG, audio/video
-1. **XML data file**: Ranking
+1. **XML data file**: Ranking of movies
 1. **SVG**: Logo
-1. **Audio/Video**: Trailer, soundtrack
+1. **Audio/Video**: Trailer or soundtrack
 
 * ## Design diagram
 ![image](https://user-images.githubusercontent.com/57717218/69469547-be290600-0d91-11ea-87df-9c16af846144.png)
