@@ -20,11 +20,11 @@ A FilmBox is a movie club for those who love cinema and movies in Cottbus, Germa
    * How to contact us (not only email, also social media links)
    * Title: Contact Us
 
-1. movieInfo.html (movie title can be a web page title?)<br>
+1. movieInfo.html <br>
    * To provide basic information about the movie. e.g. actors, poster, trailer videos… etc. 
    * Title: Movie Info
 
-1. movieRank.html (Box office… etc.)<br>
+1. movieRank.html <br>
    * People can see which film is popular now. 
    * Title: Ranking of Movies
 
