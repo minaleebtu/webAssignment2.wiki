@@ -1,7 +1,8 @@
 # WebAssignment 2a
 
 * ## Business Description
-We share information about upcoming films and recommend some movies.
+A FilmBox is a movie club for those who love cinema and movies in Cottbus, Germany. Our goal is to bring compelling upcoming and famous films to the great public. We share information about upcoming films and recommend some great movies which are worth to watch.
+
 * ## A list of the webpages (including purpose and content of each webpages)
 1. Home(landmark)<br>
 Main page
