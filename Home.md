@@ -1,4 +1,12 @@
 # WebAssignment 2a
+***
+## Contents
+* ### [Business Description](#business-description)
+* ### [A list of the webpages](#a-list-of-the-webpages)
+* ### [Look and feel requirements](#look-and-feel-requirements)
+* ### [Other requirements](#other-requirements)
+* ### [Design diagram](#design-diagram)
+***
 
 * ## Business Description
 &nbsp;A FilmBox is a movie club for those who love cinema and movies in Cottbus, Germany. Our goal is to bring compelling upcoming and famous films to the great public. We regularly meet up to watch movies together with having savory dining or drinks. You can get information about upcoming films and recommend some great movies which are worth to watch on our website.
@@ -55,7 +63,7 @@
 ### Basic layout
 ![image](https://user-images.githubusercontent.com/57717218/69471382-a441f000-0d9e-11ea-93c0-cb20eeb6f51d.png)
 
-* ## Requirements of XML data file, SVG, audio/video
+* ## Other requirements
 1. **XML data file**: Ranking of movies
 1. **SVG**: Logo
 <img src="https://user-images.githubusercontent.com/57967202/69471796-d6098580-0da3-11ea-916c-451ddcc03e84.PNG" width="300" height="250" alt="logo_svg">
